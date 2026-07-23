@@ -1,0 +1,21 @@
+# Entorno virtual
+.venv/
+env/
+venv/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribución y Builds
+build/
+*.egg-info/
+
+# Archivos de IDEs (PyCharm / VS Code)
+.idea/
+.vscode/
+
+# Configuración de pruebas
+.pytest_cache/
+.coverage

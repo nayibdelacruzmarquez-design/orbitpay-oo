@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <style>
+    .bg { fill: #0f172a; }
+    .box { fill: #1e293b; stroke: #38bdf8; stroke-width: 2; rx: 8; }
+    .title { fill: #f8fafc; font-family: monospace; font-size: 16px; font-weight: bold; }
+    .text { fill: #94a3b8; font-family: monospace; font-size: 12px; }
+    .line { stroke: #38bdf8; stroke-width: 2; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" class="bg"/>
+
+  <!-- MotorPagos -->
+  <rect x="300" y="30" width="200" height="90" class="box"/>
+  <text x="310" y="55" class="title">MotorPagos</text>
+  <text x="310" y="80" class="text">+ ejecutar_pago()</text>
+  <text x="310" y="100" class="text">+ registrar_observador()</text>
+
+  <!-- MetodoPago ABC -->
+  <rect x="300" y="190" width="200" height="80" class="box"/>
+  <text x="310" y="215" class="title">&lt;&lt;ABC&gt;&gt; MetodoPago</text>
+  <text x="310" y="245" class="text">+ procesar(cuenta, monto)</text>
+
+  <!-- Strategies -->
+  <rect x="50" y="350" width="180" height="80" class="box"/>
+  <text x="60" y="375" class="title">TarjetaCredito</text>
+  <text x="60" y="405" class="text">+ comision_porcentaje</text>
+
+  <rect x="300" y="350" width="180" height="80" class="box"/>
+  <text x="310" y="375" class="title">BilleteraDigital</text>
+  <text x="310" y="405" class="text">+ email_usuario</text>
+
+  <rect x="550" y="350" width="200" height="80" class="box"/>
+  <text x="560" y="375" class="title">TransferenciaBancaria</text>
+  <text x="560" y="405" class="text">+ cbu_origen</text>
+
+  <!-- Connectors -->
+  <line x1="400" y1="120" x2="400" y2="190" class="line"/>
+  <line x1="350" y1="270" x2="140" y2="350" class="line"/>
+  <line x1="400" y1="270" x2="400" y2="350" class="line"/>
+  <line x1="450" y1="270" x2="650" y2="350" class="line"/>
+</svg>

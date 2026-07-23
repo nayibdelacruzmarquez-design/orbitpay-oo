@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orbitpay"
+version = "1.0.0"
+description = "Motor de pagos extensible y desacoplado creado con Metodología Espiral"
+authors = [
+    { name = "Nayib de la cruz marquez" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["orbitpay*"]
+exclude = ["spikes*", "tests*", "docs*"]
